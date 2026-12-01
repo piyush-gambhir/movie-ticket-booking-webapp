@@ -28,7 +28,7 @@ QuickNix is a movie booking web app built for the StarHack hackathon. It leverag
 
 ## Setup Instructions
 
-Use Node.js 26.13.1 for local development and pnpm 12.23.0. Vercel selects Node 26 through the explicit `26.x` engine range.
+Use Node.js 26.14.0 for local development and pnpm 12.25.1. Vercel selects Node 26 through the explicit `26.x` engine range.
 `pnpm-lock.yaml` is the supported reproducible dependency graph used by CI. The
 obsolete Bun binary lockfile has been retired; Bun installation is not supported
 for this repository.

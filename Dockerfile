@@ -1,11 +1,11 @@
-FROM node:26.13.1-bookworm-slim AS base
+FROM node:26.14.0-bookworm-slim AS base
 
 FROM base AS builder
 
 WORKDIR /app
 
 COPY package.json pnpm-lock.yaml pnpm-workspace.yaml ./
-RUN npm install --global --allow-scripts=pnpm pnpm@12.23.0
+RUN npm install --global --allow-scripts=pnpm pnpm@12.25.1
 RUN pnpm install --frozen-lockfile
 COPY . .
 

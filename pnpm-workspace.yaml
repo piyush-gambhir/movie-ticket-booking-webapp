@@ -21,7 +21,8 @@ minimumReleaseAgeExclude:
   - "@next/bundle-analyzer@16.4.3"
 
 overrides:
-  "@typescript-eslint/typescript-estree>minimatch": 11.0.1
+  "@typescript-eslint/typescript-estree>minimatch": 11.0.13
+  "domutils@3.2.2": 4.1.0
   "follow-redirects@>=1.16.0 <=1.16.1": 1.16.2
   "deepmerge@>=4.2.0 <=4.3.1": 4.3.1
   "drizzle-kit@0.31.11>@esbuild-kit/esm-loader": "-"

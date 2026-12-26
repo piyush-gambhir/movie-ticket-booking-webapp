@@ -21,7 +21,8 @@ minimumReleaseAgeExclude:
   - "@next/bundle-analyzer@16.4.3"
 
 overrides:
-  "@typescript-eslint/typescript-estree>minimatch": 11.0.1
+  "@typescript-eslint/typescript-estree>minimatch": 11.0.13
+  "domutils@3.2.2": 4.1.0
   "follow-redirects@>=1.16.0 <=1.16.1": 1.16.2
   # Keep affected releases on the locally patched artifact until upstream releases a fix.
   "deepmerge@>=4.2.0 <=4.3.1": 4.3.1

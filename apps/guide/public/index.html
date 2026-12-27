@@ -50,21 +50,6 @@
         </nav>
         <div class="pitch">
           <div>
-            <small
-              ><svg
-                aria-hidden="true"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="1.8"
-                stroke-linecap="round"
-                stroke-linejoin="round"
-              >
-                <path d="m18 16 4-4-4-4" />
-                <path d="m6 8-4 4 4 4" />
-                <path d="m14.5 4-5 16" /></svg
-              >Developer guide · Open source</small
-            >
             <h1>From film listings to seats</h1>
             <p>
               Set up the QuickNix movie booking app locally. Explore the TMDB
@@ -103,165 +88,11 @@
               ></a>
             </div>
           </div>
-          <div
-            role="group"
-            class="showcase seat"
-            aria-label="Interactive preview"
-          >
-            <div class="surface">
-              <div class="chrome">
-                <svg
-                  aria-hidden="true"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="1.8"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                >
-                  <path
-                    d="M2 9a3 3 0 0 1 0 6v2a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-2a3 3 0 0 1 0-6V7a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2Z"
-                  />
-                  <path d="M13 5v2" />
-                  <path d="M13 17v2" />
-                  <path d="M13 11v2" /></svg
-                ><strong>QuickNix</strong><small>Sample</small>
-              </div>
-              <div class="screenline">SCREEN</div>
-              <div class="seating">
-                <button
-                  type="button"
-                  aria-label="Seat A1"
-                  aria-pressed="false"
-                ></button
-                ><button
-                  type="button"
-                  aria-label="Seat A2"
-                  aria-pressed="false"
-                ></button
-                ><button
-                  type="button"
-                  aria-label="Seat A3"
-                  aria-pressed="false"
-                  disabled
-                ></button
-                ><button
-                  type="button"
-                  aria-label="Seat A4"
-                  aria-pressed="false"
-                ></button
-                ><button
-                  type="button"
-                  aria-label="Seat A5"
-                  aria-pressed="false"
-                  disabled
-                ></button
-                ><button
-                  type="button"
-                  aria-label="Seat A6"
-                  aria-pressed="false"
-                ></button
-                ><button
-                  type="button"
-                  aria-label="Seat B1"
-                  aria-pressed="false"
-                ></button
-                ><button
-                  type="button"
-                  aria-label="Seat B2"
-                  aria-pressed="false"
-                ></button
-                ><button
-                  type="button"
-                  aria-label="Seat B3"
-                  aria-pressed="false"
-                  disabled
-                ></button
-                ><button
-                  type="button"
-                  aria-label="Seat B4"
-                  aria-pressed="false"
-                  disabled
-                ></button
-                ><button
-                  type="button"
-                  aria-label="Seat B5"
-                  aria-pressed="false"
-                ></button
-                ><button
-                  type="button"
-                  aria-label="Seat B6"
-                  aria-pressed="false"
-                  disabled
-                ></button
-                ><button
-                  type="button"
-                  aria-label="Seat C1"
-                  aria-pressed="false"
-                ></button
-                ><button
-                  type="button"
-                  aria-label="Seat C2"
-                  aria-pressed="false"
-                ></button
-                ><button
-                  type="button"
-                  aria-label="Seat C3"
-                  aria-pressed="false"
-                ></button
-                ><button
-                  type="button"
-                  aria-label="Seat C4"
-                  aria-pressed="false"
-                ></button
-                ><button
-                  type="button"
-                  aria-label="Seat C5"
-                  aria-pressed="false"
-                  disabled
-                ></button
-                ><button
-                  type="button"
-                  aria-label="Seat C6"
-                  aria-pressed="false"
-                ></button
-                ><button
-                  type="button"
-                  aria-label="Seat D1"
-                  aria-pressed="false"
-                ></button
-                ><button
-                  type="button"
-                  aria-label="Seat D2"
-                  aria-pressed="false"
-                ></button
-                ><button
-                  type="button"
-                  aria-label="Seat D3"
-                  aria-pressed="false"
-                ></button
-                ><button
-                  type="button"
-                  aria-label="Seat D4"
-                  aria-pressed="false"
-                  disabled
-                ></button
-                ><button
-                  type="button"
-                  aria-label="Seat D5"
-                  aria-pressed="false"
-                ></button
-                ><button
-                  type="button"
-                  aria-label="Seat D6"
-                  aria-pressed="false"
-                ></button>
-              </div>
-              <output>Choose a seat</output>
-            </div>
-          </div>
         </div>
       </div>
+      <a class="print-scene" href="#preview"
+        ><span><strong>Seat picker</strong>Try the preview</span></a
+      >
       <div class="partners">
         <span
           ><img
@@ -291,12 +122,186 @@
       </div>
     </header>
     <main class="wrap">
-      <div class="story">
-        <h2>Choose a seat in a sample screening</h2>
-        <p>
-          Try a seat selection here. The demo keeps your choice in this page and
-          never reserves a seat or submits payment.
-        </p>
+      <div id="preview">
+        <div class="story">
+          <small
+            ><svg
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="m18 16 4-4-4-4" />
+              <path d="m6 8-4 4 4 4" />
+              <path d="m14.5 4-5 16" /></svg
+            >Developer guide · Open source</small
+          >
+          <h2>Choose a seat in a sample screening</h2>
+          <p>
+            Try a seat selection here. The demo keeps your choice in this page
+            and never reserves a seat or submits payment.
+          </p>
+        </div>
+        <div
+          role="group"
+          class="showcase seat"
+          aria-label="Interactive preview"
+        >
+          <div class="surface">
+            <div class="chrome">
+              <svg
+                aria-hidden="true"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path
+                  d="M2 9a3 3 0 0 1 0 6v2a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-2a3 3 0 0 1 0-6V7a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2Z"
+                />
+                <path d="M13 5v2" />
+                <path d="M13 17v2" />
+                <path d="M13 11v2" /></svg
+              ><strong>QuickNix</strong><small>Sample</small>
+            </div>
+            <div class="screenline">SCREEN</div>
+            <div class="seating">
+              <button
+                type="button"
+                aria-label="Seat A1"
+                aria-pressed="false"
+              ></button
+              ><button
+                type="button"
+                aria-label="Seat A2"
+                aria-pressed="false"
+              ></button
+              ><button
+                type="button"
+                aria-label="Seat A3"
+                aria-pressed="false"
+                disabled
+              ></button
+              ><button
+                type="button"
+                aria-label="Seat A4"
+                aria-pressed="false"
+              ></button
+              ><button
+                type="button"
+                aria-label="Seat A5"
+                aria-pressed="false"
+                disabled
+              ></button
+              ><button
+                type="button"
+                aria-label="Seat A6"
+                aria-pressed="false"
+              ></button
+              ><button
+                type="button"
+                aria-label="Seat B1"
+                aria-pressed="false"
+              ></button
+              ><button
+                type="button"
+                aria-label="Seat B2"
+                aria-pressed="false"
+              ></button
+              ><button
+                type="button"
+                aria-label="Seat B3"
+                aria-pressed="false"
+                disabled
+              ></button
+              ><button
+                type="button"
+                aria-label="Seat B4"
+                aria-pressed="false"
+                disabled
+              ></button
+              ><button
+                type="button"
+                aria-label="Seat B5"
+                aria-pressed="false"
+              ></button
+              ><button
+                type="button"
+                aria-label="Seat B6"
+                aria-pressed="false"
+                disabled
+              ></button
+              ><button
+                type="button"
+                aria-label="Seat C1"
+                aria-pressed="false"
+              ></button
+              ><button
+                type="button"
+                aria-label="Seat C2"
+                aria-pressed="false"
+              ></button
+              ><button
+                type="button"
+                aria-label="Seat C3"
+                aria-pressed="false"
+              ></button
+              ><button
+                type="button"
+                aria-label="Seat C4"
+                aria-pressed="false"
+              ></button
+              ><button
+                type="button"
+                aria-label="Seat C5"
+                aria-pressed="false"
+                disabled
+              ></button
+              ><button
+                type="button"
+                aria-label="Seat C6"
+                aria-pressed="false"
+              ></button
+              ><button
+                type="button"
+                aria-label="Seat D1"
+                aria-pressed="false"
+              ></button
+              ><button
+                type="button"
+                aria-label="Seat D2"
+                aria-pressed="false"
+              ></button
+              ><button
+                type="button"
+                aria-label="Seat D3"
+                aria-pressed="false"
+              ></button
+              ><button
+                type="button"
+                aria-label="Seat D4"
+                aria-pressed="false"
+                disabled
+              ></button
+              ><button
+                type="button"
+                aria-label="Seat D5"
+                aria-pressed="false"
+              ></button
+              ><button
+                type="button"
+                aria-label="Seat D6"
+                aria-pressed="false"
+              ></button>
+            </div>
+            <output>Choose a seat</output>
+          </div>
+        </div>
       </div>
       <section id="examples">
         <div>

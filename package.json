@@ -18,7 +18,10 @@
     "build:ci": "node scripts/build-ci.mjs",
     "test:drizzle-security": "node --test tests/security/drizzle-loader.test.mjs",
     "bundle:analyze": "next analyze --output",
-    "bundle:export": "next analyze export"
+    "bundle:export": "next analyze export",
+    "guide:dev": "npm --prefix apps/guide run dev",
+    "guide:build": "node apps/guide/build.mjs",
+    "guide:check": "node --check apps/guide/public/site.js && node apps/guide/build.mjs"
   },
   "dependencies": {
     "@auth/drizzle-adapter": "^1.11.3",

@@ -33,3 +33,19 @@ copy.addEventListener("click", async () => {
     status.textContent = "Copy";
   }, 2100);
 });
+
+const seats = [...document.querySelectorAll(".seating button")];
+for (const seat of seats)
+  seat.addEventListener("click", () => {
+    seat.setAttribute(
+      "aria-pressed",
+      String(seat.getAttribute("aria-pressed") !== "true"),
+    );
+    const selected = seats.filter(
+      (s) => s.getAttribute("aria-pressed") === "true",
+    );
+    document.querySelector(".surface output").textContent = selected.length
+      ? "Selected · " +
+        selected.map((s) => s.getAttribute("aria-label").slice(5)).join(", ")
+      : "Choose a seat";
+  });

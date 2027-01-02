@@ -12,12 +12,9 @@ concurrency:
 
 jobs:
   check:
-    name: Node ${{ matrix.node }}
+    name: Node 26
     runs-on: ubuntu-24.04-arm
     timeout-minutes: 10
-    strategy:
-      matrix:
-        node: ["26.13.0"]
     steps:
       - uses: actions/checkout@v7
 
@@ -27,7 +24,7 @@ jobs:
 
       - uses: actions/setup-node@v7
         with:
-          node-version: ${{ matrix.node }}
+          node-version: "26.13.0"
           cache: pnpm
 
       - run: pnpm install --frozen-lockfile

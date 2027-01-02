@@ -4,7 +4,9 @@ allowBuilds:
   esbuild: true
   unrs-resolver: true
 minimumReleaseAgeExclude:
-  - minimatch@11.0.1
+  - minimatch@11.0.33
+  - "@isaacs/nonrecursive-glob-match@1.1.15"
+  - js-yaml@4.4.1
   - follow-redirects@1.16.2
   - "@next/env@16.4.3"
   - "@next/eslint-plugin-next@16.4.3"
@@ -21,7 +23,14 @@ minimumReleaseAgeExclude:
   - "@next/bundle-analyzer@16.4.3"
 
 overrides:
-  "@typescript-eslint/typescript-estree>minimatch": 11.0.1
+  "@typescript-eslint/typescript-estree>minimatch": 11.0.33
+  "@isaacs/nonrecursive-glob-match@>=1.0.1 <=1.1.10": 1.1.15
+  "cross-spawn@>=7.0.0 <7.1.1": 7.1.2
+  "semver@>=7.0.0 <7.8.6": 7.8.6
+  "semver@>=6.0.0 <6.3.2": 6.3.2
+  "domutils@>=1.0.0 <=4.0.2": 4.1.2
+  "axios@>=1.0.0 <1.22.0": 1.23.0
+  "js-yaml@>=4.0.0 <4.3.3": 4.4.1
   "follow-redirects@>=1.16.0 <=1.16.1": 1.16.2
   # Keep affected releases on the locally patched artifact until upstream releases a fix.
   "deepmerge@>=4.2.0 <=4.3.1": 4.3.1
